@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce App",
+  "description": "An e-commerce application featuring product listings, detailed product views, interactive shopping cart, checkout and order processing, and user registration and authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
